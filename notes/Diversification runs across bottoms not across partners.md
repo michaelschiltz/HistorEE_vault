@@ -32,12 +32,17 @@ Five partners in one ship are one fortune. If the hull goes down, all five lose 
 
 Sailing in convoy, as the Spanish *flotas* did, reduced perils that struck ships separately — corsairs, single-ship wrecks on unfamiliar coasts — and concentrated those that strike a fleet together: a hurricane, a squadron, a war. Whether the trade-off lowered or raised the merchant's ruin probability depends on which peril dominated the route and season. **For the coding: record for each deed whether the venture sailed alone or in a fleet**, because the same contract form carries a different ρ in the two cases.
 
+**[Added 2026-12-29] The case is Middelburg.** From 1568 the Castilian wool ships could sail only in convoy and under licence. In February 1574 rebels took the whole fleet, and 147 underwriters were ruined at once (Casado Alonso 2021, 337–338). In ordinary years the link between losses was weak: [[Losses of one year are weakly linked and losses of one event are not]].
+
+**[Added 2026-12-29] The models agree on the main point.** In HistorEE_models a man alone with two ventures of his own grows exactly as fast as two partners who pool one each. The gain comes from the number of ventures. What a partnership adds is access to a second one.
+
 ## The counter-proverb
 
 Mark Twain inverted the rule in *Pudd'nhead Wilson* (1894): "Put all your eggs in the one basket and—WATCH THAT BASKET." Concentration with close monitoring is a real alternative, and it is the one [[Institutions substitute state-verification for outcome-inference as ruin exposure rises]] predicts where agents can be watched: it lowers the variance of the single venture instead of averaging it with others. The two strategies should sort on whether the peril is controllable by conduct (watch the basket) or not (spread the baskets).
 
 ## Links
 
+- [[Losses of one year are weakly linked and losses of one event are not]]
 - [[Under absorption pooling raises the probability of ruin to the power of the pool]]
 - [[Pooling's sign is set by the correlation of its baskets]]
 - [[The Fugger diversified activity while concentrating the barrier]]

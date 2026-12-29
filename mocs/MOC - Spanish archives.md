@@ -42,7 +42,7 @@ Country hub under [[MOC - European archives and digital collections]], which car
 ## The consulado towns
 
 - [[Archivo Foral de Bizkaia - the Consulado de Bilbao]] — the Ordenanzas de Bilbao, a merchant body codifying its own rules
-- [[Consulado de Burgos - the universidad de mercaderes]] — insurance ordinances of 1538, and an uncoded identity-wrapper at Bruges. Records dispersed; custodial map not yet drawn
+- [[Consulado de Burgos - the universidad de mercaderes]] — insurance ordinances of 1538, and an uncoded identity-wrapper at Bruges. Archive at the Diputación Provincial, partly online: insurance judgments 1561–97 and registers of policies from 1567 (corrected 2026-12-29)
 
 ## Litigation
 
@@ -50,7 +50,7 @@ Country hub under [[MOC - European archives and digital collections]], which car
 
 ## Open questions
 
-- **Burgos is the weakest placement.** No consolidated archive; the custodial map is a desk task and should precede any trip
+- **Burgos** was the weakest placement and is now one of the better ones: consolidated, catalogued and partly online (2026-12-29). Open: a reader for the hands, and the terms for reproducing images
 - **IIIF and bulk download** unknown for every Spanish portal
 - The **Real Compañía Guipuzcoana** records are split across AHN, AGI and Basque custody, and the split is unestablished
 - Reproduction rights are unfilled for every row

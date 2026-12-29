@@ -62,6 +62,8 @@ A fourth, not read on the page: canonist doctrine that a guaranteed-capital cont
 
 ## Links
 
+- [[The contrast to test is the shape of the hazard not land against sea]] — the contrast as restated on 2026-12-29; the caravan is on land and can be lost whole
+- [[Lydon 2009 on who bears the loss on a caravan]]
 - [[Goods aboard and a share of loss are survivable apart and lethal together]]
 - [[Carrying one's own goods pays over a working life and loses over a century]]
 - [[A forecast from the record pitted against a forecast from the code locates where model and history part]]

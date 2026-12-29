@@ -244,3 +244,10 @@ Where the sources for the European companies are and are not machine-readable is
 - [[Rival accounts are tested on the same deeds by how well each foretold them]] — K in place of *p*-values; the voyage is the unit; "undecided" is a result
 - [[Viadro used one form of contract for each voyage whoever the investor was]] — eleven voyages, 1197–1212; why three contracts on one ship are one decision
 - [[Rival accounts session - model runs, Venetian deeds and Barcelona 2026-12-23]] — session record, rulings, mistakes, what stays closed
+
+## Added 2026-12-29 — the Burgos judgments
+
+- [[Burgos judgments session - ships lost together 2026-12-29]] — session record: what happened in order, what MS decided, mistakes, what stays closed
+- [[A missed prediction keeps its score and carries a footnote on what the miss shows]] — how a disagreement over a miss became a rule, with the approved footnote
+- [[An account book is silent on what its clerk did not need]] — Burgos: the causes of loss stood in the lost case files, not in the account of fees
+- [[A clerk's page totals check a transcription and correct the printed series]] — 131 of 144 pages agree; a year's printed total holds one of two accounts

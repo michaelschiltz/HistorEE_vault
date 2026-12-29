@@ -207,3 +207,8 @@ Hubbed at [[MOC - Defending the ergodicity claim]]; listed here because the sour
 - [[Survival bounds which contracts can last and does not say which people chose]] — the arithmetic of ruin stands; the step to why people chose a contract needs facts the record often lacks
 - [[A fixed debt larger than a man's goods ruins him where a share would not]] — ninth analysis: a sea loan of twice his goods ruins about half of all travellers in 25 voyages, the *comanda* none
 - [[A second start raises a ruined traveller's chances at little cost to the investor]] — tenth analysis: 46 per cent come through if dropped, 61 or 67 if taken up again
+
+## Added 2026-12-29 — the Burgos judgments
+
+- [[Losses of one year are weakly linked and losses of one event are not]] — Burgos 1566–77: 8 per cent paid, a link of about 0.03; Middelburg 1574 ruined 147 insurers at once
+- [[The contrast to test is the shape of the hazard not land against sea]] — three questions in place of terrain; the caravan separates them

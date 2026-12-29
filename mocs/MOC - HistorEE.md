@@ -497,3 +497,13 @@ Project hub for the book. Atomic notes hang off both this project MOC and a them
 - [[The Venetian sea loan gave way first to a two-sided share and then to a one-sided one]] — April 1182, then about 1200–1204; nos. 533 and 862 show the two-sided share living on as *compagnia*
 - [[Viadro used one form of contract for each voyage whoever the investor was]] — eleven voyages, 1197–1212; why three contracts on one ship are one decision
 - [[Where a fixed claim is paid decides how its value comes home]] — MS's idea of centre and edge, from flow of funds: holds for Barcelona, fails for Venice about 1183
+
+## Added 2026-12-29 — the Burgos judgments
+
+- [[Burgos judgments session - ships lost together 2026-12-29]] — session record: what happened in order, what MS decided, mistakes, what stays closed
+- [[A missed prediction keeps its score and carries a footnote on what the miss shows]] — how a disagreement over a miss became a rule, with the approved footnote
+- [[An account book is silent on what its clerk did not need]] — Burgos: the causes of loss stood in the lost case files, not in the account of fees
+- [[A clerk's page totals check a transcription and correct the printed series]] — 131 of 144 pages agree; a year's printed total holds one of two accounts
+- [[Losses of one year are weakly linked and losses of one event are not]] — Burgos 1566–77: 8 per cent paid, a link of about 0.03; Middelburg 1574 ruined 147 insurers at once
+- [[The contrast to test is the shape of the hazard not land against sea]] — three questions in place of terrain; the caravan separates them
+- [[Lydon 2009 on who bears the loss on a caravan]] — a travelling agent is not answerable for accident or seizure; the salt lease of 1911

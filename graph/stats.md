@@ -6,17 +6,17 @@
 
 |                                                    | count |
 |----------------------------------------------------|------:|
-| Notes in `notes/`                                  |   735 |
-| of which `permanent` (arguments)                   |   350 |
-| of which `reference` (archives, editions, tooling) |   334 |
-| of which `source` (literature)                     |    51 |
+| Notes in `notes/`                                  |   742 |
+| of which `permanent` (arguments)                   |   355 |
+| of which `reference` (archives, editions, tooling) |   335 |
+| of which `source` (literature)                     |    52 |
 | Maps of Content in `mocs/`                         |    29 |
 
 ## `permanent` notes by status
 
 | status       | count |
 |--------------|------:|
-| `seed`       |   339 |
+| `seed`       |   344 |
 | `stub`       |    10 |
 | `superseded` |     1 |
 

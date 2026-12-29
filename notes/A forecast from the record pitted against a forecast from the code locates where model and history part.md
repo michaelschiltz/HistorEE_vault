@@ -41,7 +41,7 @@ The method reads survival as evidence about the filter, not about the survivor (
 ## Weak points
 
 - **The two forecasters are not independent.** MS co-designed the model and has seen earlier rounds, and the assistant has read the same record.
-- **The brief is a selection.** The assistant assembles the record evidence, so the record forecast is conditioned on what it chose to show. Tagging every item to its source lets MS check the brief and add to it.
+- **The brief is a selection.** The assistant assembles the record evidence, so the record forecast is conditioned on what it chose to show. Tagging every item to its source lets MS check the brief and add to it. *[Added 2026-12-29: in the Burgos round the brief left out that two of the four years were years of war at sea. MS noticed that the questions turned on it, and revised three figures before the commit ([[Burgos judgments session - ships lost together 2026-12-29]]).]*
 - **A record forecast scores agreement, not skill.** A low score means the model reproduces history. It does not mean the forecaster was good at foreseeing code.
 
 ## First application
@@ -50,6 +50,7 @@ The fourth round of HistorEE_models predictions, after the recalibrated-hazard a
 
 ## Links
 
+- [[A missed prediction keeps its score and carries a footnote on what the miss shows]]
 - [[MOC - Historiography and method]]
 - [[MOC - HistorEE]]
 - [[Lumpy loss alone closes the labour partner's share of loss at sea]]

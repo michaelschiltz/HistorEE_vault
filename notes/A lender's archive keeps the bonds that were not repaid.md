@@ -30,6 +30,7 @@ A bond is returned to the debtor or cancelled when it is paid, and kept by the c
 
 ## Links
 
+- [[An account book is silent on what its clerk did not need]] — the other filter: the purpose of a record decides what it says
 - [[Survival bounds which contracts can last and does not say which people chose]] — the Venetian case runs the other way: receipts were kept by debtors because the debt was paid
 - [[Shiba 1933 and 1937 on nagegane - reading 2026-12-21]]
 - [[Kaijogin coding and application 2026-12-08]]

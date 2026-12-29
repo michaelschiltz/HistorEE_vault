@@ -26,6 +26,10 @@ The **`Pergaminos`** collection has been digitised. ⚠️ Whether any of the *p
 
 The first pass was scoped to the Atlantic complex, the Crown of Aragon and the consulado towns, and litigation was not a category in that scheme. **The category arrived later, out of the Dutch and Italian passes**, and this is the row it generates in Spain. Recorded here so the Spanish set is not silently organised on a principle the other countries' sets have since abandoned.
 
+## An insurance suit on a whole fleet
+
+**Added 2026-12-29, from the literature; not seen.** The taking of the Castilian wool fleet at Middelburg in 1574 led to a suit of seven years between merchants and Burgos insurers. 220 pieces survive: questioning of witnesses, bills of lading, original policies, freight accounts and the laws applied (Casado Alonso 2021, 38–39; `Pleitos civiles, Masas (f)`, cajas 1041,4/1050,1). It is the fullest record known here of a loss shared by many ([[Losses of one year are weakly linked and losses of one event are not]]).
+
 ## Links
 
 - [[MOC - Spanish archives]]

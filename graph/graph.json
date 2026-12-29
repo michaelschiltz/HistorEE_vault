@@ -28,6 +28,15 @@
       "shape": "dot"
     },
     {
+      "id": "A clerk's page totals check a transcription and correct the printed series",
+      "type": "permanent",
+      "group": "seed",
+      "label": "A clerk's page totals check a transcription and correct the printed series",
+      "value": 11,
+      "color": "#1b9e77",
+      "shape": "dot"
+    },
+    {
       "id": "A coder's claim to have read a source in full is a self-report until a page count backs it",
       "type": "permanent",
       "group": "seed",
@@ -122,7 +131,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "A forecast from the record pitted against a forecast from the code locates where model and history part",
-      "value": 21,
+      "value": 25,
       "color": "#1b9e77",
       "shape": "dot"
     },
@@ -140,7 +149,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "A lender's archive keeps the bonds that were not repaid",
-      "value": 17,
+      "value": 19,
       "color": "#1b9e77",
       "shape": "dot"
     },
@@ -168,6 +177,15 @@
       "group": "seed",
       "label": "A migrated institution collects local names not local forms",
       "value": 39,
+      "color": "#1b9e77",
+      "shape": "dot"
+    },
+    {
+      "id": "A missed prediction keeps its score and carries a footnote on what the miss shows",
+      "type": "permanent",
+      "group": "seed",
+      "label": "A missed prediction keeps its score and carries a footnote on what the miss shows",
+      "value": 13,
       "color": "#1b9e77",
       "shape": "dot"
     },
@@ -229,7 +247,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "A prediction is evidence only if its priority is committed",
-      "value": 21,
+      "value": 22,
       "color": "#1b9e77",
       "shape": "dot"
     },
@@ -455,6 +473,15 @@
       "group": "seed",
       "label": "An absorbing barrier breaks ergodicity by construction",
       "value": 74,
+      "color": "#1b9e77",
+      "shape": "dot"
+    },
+    {
+      "id": "An account book is silent on what its clerk did not need",
+      "type": "permanent",
+      "group": "seed",
+      "label": "An account book is silent on what its clerk did not need",
+      "value": 17,
       "color": "#1b9e77",
       "shape": "dot"
     },
@@ -1152,6 +1179,15 @@
       "shape": "dot"
     },
     {
+      "id": "Burgos judgments session - ships lost together 2026-12-29",
+      "type": "reference",
+      "group": "reference",
+      "label": "Burgos judgments session - ships lost together 2026-12-29",
+      "value": 29,
+      "color": "#cfc9be",
+      "shape": "dot"
+    },
+    {
       "id": "C 66 - the Patent Rolls and the charters",
       "type": "reference",
       "group": "reference",
@@ -1210,7 +1246,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Carrying one's own goods pays over a working life and loses over a century",
-      "value": 13,
+      "value": 14,
       "color": "#1b9e77",
       "shape": "dot"
     },
@@ -1462,7 +1498,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Consulado de Burgos - the universidad de mercaderes",
-      "value": 20,
+      "value": 26,
       "color": "#cfc9be",
       "shape": "dot"
     },
@@ -1642,7 +1678,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Diversification runs across bottoms not across partners",
-      "value": 29,
+      "value": 33,
       "color": "#1b9e77",
       "shape": "dot"
     },
@@ -2952,12 +2988,30 @@
       "shape": "dot"
     },
     {
+      "id": "Losses of one year are weakly linked and losses of one event are not",
+      "type": "permanent",
+      "group": "seed",
+      "label": "Losses of one year are weakly linked and losses of one event are not",
+      "value": 19,
+      "color": "#1b9e77",
+      "shape": "dot"
+    },
+    {
       "id": "Lumpy loss alone closes the labour partner's share of loss at sea",
       "type": "permanent",
       "group": "seed",
       "label": "Lumpy loss alone closes the labour partner's share of loss at sea",
       "value": 18,
       "color": "#1b9e77",
+      "shape": "dot"
+    },
+    {
+      "id": "Lydon 2009 on who bears the loss on a caravan",
+      "type": "source",
+      "group": "source",
+      "label": "Lydon 2009 on who bears the loss on a caravan",
+      "value": 12,
+      "color": "#7570b3",
       "shape": "dot"
     },
     {
@@ -3217,7 +3271,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Narrative evidence of practice supports presence never absence",
-      "value": 17,
+      "value": 18,
       "color": "#1b9e77",
       "shape": "dot"
     },
@@ -3559,7 +3613,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Outright loss narrows the share of loss a labour partner can survive at sea",
-      "value": 19,
+      "value": 20,
       "color": "#1b9e77",
       "shape": "dot"
     },
@@ -3730,7 +3784,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Pooling's sign is set by the correlation of its baskets",
-      "value": 71,
+      "value": 72,
       "color": "#1b9e77",
       "shape": "dot"
     },
@@ -3757,7 +3811,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Premiums overstate the total-loss hazard about threefold",
-      "value": 9,
+      "value": 10,
       "color": "#1b9e77",
       "shape": "dot"
     },
@@ -3910,7 +3964,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Real Chancilleria de Valladolid",
-      "value": 13,
+      "value": 14,
       "color": "#cfc9be",
       "shape": "dot"
     },
@@ -4081,7 +4135,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Rival accounts are tested on the same deeds by how well each foretold them",
-      "value": 13,
+      "value": 14,
       "color": "#1b9e77",
       "shape": "dot"
     },
@@ -4090,7 +4144,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Rival accounts session - model runs, Venetian deeds and Barcelona 2026-12-23",
-      "value": 23,
+      "value": 24,
       "color": "#cfc9be",
       "shape": "dot"
     },
@@ -4576,7 +4630,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Stadsarchief Brugge - the Hanse and the nations",
-      "value": 14,
+      "value": 18,
       "color": "#cfc9be",
       "shape": "dot"
     },
@@ -5161,7 +5215,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The OCR text layer evidences a clause's presence, not its absence",
-      "value": 18,
+      "value": 19,
       "color": "#1b9e77",
       "shape": "dot"
     },
@@ -5332,7 +5386,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The amana-daman structure refuses to infer fault from loss",
-      "value": 37,
+      "value": 38,
       "color": "#1b9e77",
       "shape": "dot"
     },
@@ -5499,6 +5553,15 @@
       "shape": "dot"
     },
     {
+      "id": "The contrast to test is the shape of the hazard not land against sea",
+      "type": "permanent",
+      "group": "seed",
+      "label": "The contrast to test is the shape of the hazard not land against sea",
+      "value": 16,
+      "color": "#1b9e77",
+      "shape": "dot"
+    },
+    {
       "id": "The corporate components generalise expectations in time, socially and in substance",
       "type": "permanent",
       "group": "seed",
@@ -5530,7 +5593,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The deficit reading of absence is the scalar ranking in evidentiary form",
-      "value": 48,
+      "value": 49,
       "color": "#1b9e77",
       "shape": "dot"
     },
@@ -6511,7 +6574,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Where the working partner bears the loss the venture stays on land",
-      "value": 12,
+      "value": 16,
       "color": "#1b9e77",
       "shape": "dot"
     },
@@ -6718,7 +6781,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Ergodicity and the time-ensemble distinction",
-      "value": 272,
+      "value": 276,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6763,7 +6826,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - HistorEE",
-      "value": 766,
+      "value": 780,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6772,7 +6835,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Historiography and method",
-      "value": 318,
+      "value": 326,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6835,7 +6898,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Risk-sharing vs risk-pricing",
-      "value": 273,
+      "value": 281,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -7034,6 +7097,26 @@
     {
       "from": "A claim set chosen after the coding reports the analyst",
       "to": "organizational_forms"
+    },
+    {
+      "from": "A clerk's page totals check a transcription and correct the printed series",
+      "to": "An account book is silent on what its clerk did not need"
+    },
+    {
+      "from": "A clerk's page totals check a transcription and correct the printed series",
+      "to": "Burgos judgments session - ships lost together 2026-12-29"
+    },
+    {
+      "from": "A clerk's page totals check a transcription and correct the printed series",
+      "to": "Losses of one year are weakly linked and losses of one event are not"
+    },
+    {
+      "from": "A clerk's page totals check a transcription and correct the printed series",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "A clerk's page totals check a transcription and correct the printed series",
+      "to": "MOC - Historiography and method"
     },
     {
       "from": "A coder's claim to have read a source in full is a self-report until a page count backs it",
@@ -7405,7 +7488,15 @@
     },
     {
       "from": "A forecast from the record pitted against a forecast from the code locates where model and history part",
+      "to": "A missed prediction keeps its score and carries a footnote on what the miss shows"
+    },
+    {
+      "from": "A forecast from the record pitted against a forecast from the code locates where model and history part",
       "to": "A prediction is evidence only if its priority is committed"
+    },
+    {
+      "from": "A forecast from the record pitted against a forecast from the code locates where model and history part",
+      "to": "Burgos judgments session - ships lost together 2026-12-29"
     },
     {
       "from": "A forecast from the record pitted against a forecast from the code locates where model and history part",
@@ -7502,6 +7593,10 @@
     {
       "from": "A heuristic is defended by its error distribution not by its accuracy",
       "to": "Time-average optimization is a survivorship property not an intention"
+    },
+    {
+      "from": "A lender's archive keeps the bonds that were not repaid",
+      "to": "An account book is silent on what its clerk did not need"
     },
     {
       "from": "A lender's archive keeps the bonds that were not repaid",
@@ -7658,6 +7753,34 @@
     {
       "from": "A migrated institution collects local names not local forms",
       "to": "organizational_forms"
+    },
+    {
+      "from": "A missed prediction keeps its score and carries a footnote on what the miss shows",
+      "to": "A forecast from the record pitted against a forecast from the code locates where model and history part"
+    },
+    {
+      "from": "A missed prediction keeps its score and carries a footnote on what the miss shows",
+      "to": "A prediction is evidence only if its priority is committed"
+    },
+    {
+      "from": "A missed prediction keeps its score and carries a footnote on what the miss shows",
+      "to": "An account book is silent on what its clerk did not need"
+    },
+    {
+      "from": "A missed prediction keeps its score and carries a footnote on what the miss shows",
+      "to": "Burgos judgments session - ships lost together 2026-12-29"
+    },
+    {
+      "from": "A missed prediction keeps its score and carries a footnote on what the miss shows",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "A missed prediction keeps its score and carries a footnote on what the miss shows",
+      "to": "MOC - Historiography and method"
+    },
+    {
+      "from": "A missed prediction keeps its score and carries a footnote on what the miss shows",
+      "to": "Rival accounts are tested on the same deeds by how well each foretold them"
     },
     {
       "from": "A numbered paragraph of a Rota decision may state the losing argument",
@@ -8806,6 +8929,38 @@
     {
       "from": "An absorbing barrier breaks ergodicity by construction",
       "to": "The real cut is shielded-and-pooled versus unshielded"
+    },
+    {
+      "from": "An account book is silent on what its clerk did not need",
+      "to": "A lender's archive keeps the bonds that were not repaid"
+    },
+    {
+      "from": "An account book is silent on what its clerk did not need",
+      "to": "A missed prediction keeps its score and carries a footnote on what the miss shows"
+    },
+    {
+      "from": "An account book is silent on what its clerk did not need",
+      "to": "Burgos judgments session - ships lost together 2026-12-29"
+    },
+    {
+      "from": "An account book is silent on what its clerk did not need",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "An account book is silent on what its clerk did not need",
+      "to": "MOC - Historiography and method"
+    },
+    {
+      "from": "An account book is silent on what its clerk did not need",
+      "to": "Narrative evidence of practice supports presence never absence"
+    },
+    {
+      "from": "An account book is silent on what its clerk did not need",
+      "to": "The OCR text layer evidences a clause's presence, not its absence"
+    },
+    {
+      "from": "An account book is silent on what its clerk did not need",
+      "to": "The deficit reading of absence is the scalar ranking in evidentiary form"
     },
     {
       "from": "Ancarano's consilium 332 caps the passive partner's liability to a creditor at the company's body",
@@ -10960,6 +11115,66 @@
       "to": "loss_mitigation_forms"
     },
     {
+      "from": "Burgos judgments session - ships lost together 2026-12-29",
+      "to": "A clerk's page totals check a transcription and correct the printed series"
+    },
+    {
+      "from": "Burgos judgments session - ships lost together 2026-12-29",
+      "to": "A forecast from the record pitted against a forecast from the code locates where model and history part"
+    },
+    {
+      "from": "Burgos judgments session - ships lost together 2026-12-29",
+      "to": "A missed prediction keeps its score and carries a footnote on what the miss shows"
+    },
+    {
+      "from": "Burgos judgments session - ships lost together 2026-12-29",
+      "to": "An account book is silent on what its clerk did not need"
+    },
+    {
+      "from": "Burgos judgments session - ships lost together 2026-12-29",
+      "to": "Carrying one's own goods pays over a working life and loses over a century"
+    },
+    {
+      "from": "Burgos judgments session - ships lost together 2026-12-29",
+      "to": "Consulado de Burgos - the universidad de mercaderes"
+    },
+    {
+      "from": "Burgos judgments session - ships lost together 2026-12-29",
+      "to": "Diversification runs across bottoms not across partners"
+    },
+    {
+      "from": "Burgos judgments session - ships lost together 2026-12-29",
+      "to": "Losses of one year are weakly linked and losses of one event are not"
+    },
+    {
+      "from": "Burgos judgments session - ships lost together 2026-12-29",
+      "to": "Lydon 2009 on who bears the loss on a caravan"
+    },
+    {
+      "from": "Burgos judgments session - ships lost together 2026-12-29",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "Burgos judgments session - ships lost together 2026-12-29",
+      "to": "MOC - Historiography and method"
+    },
+    {
+      "from": "Burgos judgments session - ships lost together 2026-12-29",
+      "to": "MOC - Risk-sharing vs risk-pricing"
+    },
+    {
+      "from": "Burgos judgments session - ships lost together 2026-12-29",
+      "to": "Rival accounts session - model runs, Venetian deeds and Barcelona 2026-12-23"
+    },
+    {
+      "from": "Burgos judgments session - ships lost together 2026-12-29",
+      "to": "Stadsarchief Brugge - the Hanse and the nations"
+    },
+    {
+      "from": "Burgos judgments session - ships lost together 2026-12-29",
+      "to": "The contrast to test is the shape of the hazard not land against sea"
+    },
+    {
       "from": "C 66 - the Patent Rolls and the charters",
       "to": "Archives departementales du Nord - the Chambre des comptes de Lille"
     },
@@ -12001,7 +12216,19 @@
     },
     {
       "from": "Consulado de Burgos - the universidad de mercaderes",
+      "to": "A clerk's page totals check a transcription and correct the printed series"
+    },
+    {
+      "from": "Consulado de Burgos - the universidad de mercaderes",
+      "to": "An account book is silent on what its clerk did not need"
+    },
+    {
+      "from": "Consulado de Burgos - the universidad de mercaderes",
       "to": "Archivo Foral de Bizkaia - the Consulado de Bilbao"
+    },
+    {
+      "from": "Consulado de Burgos - the universidad de mercaderes",
+      "to": "Burgos judgments session - ships lost together 2026-12-29"
     },
     {
       "from": "Consulado de Burgos - the universidad de mercaderes",
@@ -12014,6 +12241,10 @@
     {
       "from": "Consulado de Burgos - the universidad de mercaderes",
       "to": "MOC - European archives and digital collections"
+    },
+    {
+      "from": "Consulado de Burgos - the universidad de mercaderes",
+      "to": "Stadsarchief Brugge - the Hanse and the nations"
     },
     {
       "from": "Consulado de Burgos - the universidad de mercaderes",
@@ -12670,6 +12901,10 @@
     {
       "from": "Diversification runs across bottoms not across partners",
       "to": "Institutions substitute state-verification for outcome-inference as ruin exposure rises"
+    },
+    {
+      "from": "Diversification runs across bottoms not across partners",
+      "to": "Losses of one year are weakly linked and losses of one event are not"
     },
     {
       "from": "Diversification runs across bottoms not across partners",
@@ -17468,6 +17703,38 @@
       "to": "VOC digital corpus - what is online and on what terms"
     },
     {
+      "from": "Losses of one year are weakly linked and losses of one event are not",
+      "to": "A clerk's page totals check a transcription and correct the printed series"
+    },
+    {
+      "from": "Losses of one year are weakly linked and losses of one event are not",
+      "to": "Burgos judgments session - ships lost together 2026-12-29"
+    },
+    {
+      "from": "Losses of one year are weakly linked and losses of one event are not",
+      "to": "Diversification runs across bottoms not across partners"
+    },
+    {
+      "from": "Losses of one year are weakly linked and losses of one event are not",
+      "to": "MOC - Ergodicity and the time-ensemble distinction"
+    },
+    {
+      "from": "Losses of one year are weakly linked and losses of one event are not",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "Losses of one year are weakly linked and losses of one event are not",
+      "to": "MOC - Risk-sharing vs risk-pricing"
+    },
+    {
+      "from": "Losses of one year are weakly linked and losses of one event are not",
+      "to": "Pooling's sign is set by the correlation of its baskets"
+    },
+    {
+      "from": "Losses of one year are weakly linked and losses of one event are not",
+      "to": "Premiums overstate the total-loss hazard about threefold"
+    },
+    {
       "from": "Lumpy loss alone closes the labour partner's share of loss at sea",
       "to": "An absorbing barrier breaks ergodicity by construction"
     },
@@ -17510,6 +17777,30 @@
     {
       "from": "Lumpy loss alone closes the labour partner's share of loss at sea",
       "to": "The isqa refuses the agent's shield"
+    },
+    {
+      "from": "Lydon 2009 on who bears the loss on a caravan",
+      "to": "Burgos judgments session - ships lost together 2026-12-29"
+    },
+    {
+      "from": "Lydon 2009 on who bears the loss on a caravan",
+      "to": "Losses of one year are weakly linked and losses of one event are not"
+    },
+    {
+      "from": "Lydon 2009 on who bears the loss on a caravan",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "Lydon 2009 on who bears the loss on a caravan",
+      "to": "MOC - Risk-sharing vs risk-pricing"
+    },
+    {
+      "from": "Lydon 2009 on who bears the loss on a caravan",
+      "to": "The contrast to test is the shape of the hazard not land against sea"
+    },
+    {
+      "from": "Lydon 2009 on who bears the loss on a caravan",
+      "to": "Where the working partner bears the loss the venture stays on land"
     },
     {
       "from": "MICOLL - Padua ERC tracing commercial-law terms is a transmission control not a rival",
@@ -19241,6 +19532,10 @@
     },
     {
       "from": "MOC - Ergodicity and the time-ensemble distinction",
+      "to": "Losses of one year are weakly linked and losses of one event are not"
+    },
+    {
+      "from": "MOC - Ergodicity and the time-ensemble distinction",
       "to": "MOC - Defending the ergodicity claim"
     },
     {
@@ -19410,6 +19705,10 @@
     {
       "from": "MOC - Ergodicity and the time-ensemble distinction",
       "to": "The commenda splits a dynamic that has no utility representation"
+    },
+    {
+      "from": "MOC - Ergodicity and the time-ensemble distinction",
+      "to": "The contrast to test is the shape of the hazard not land against sea"
     },
     {
       "from": "MOC - Ergodicity and the time-ensemble distinction",
@@ -20101,6 +20400,10 @@
     },
     {
       "from": "MOC - HistorEE",
+      "to": "A clerk's page totals check a transcription and correct the printed series"
+    },
+    {
+      "from": "MOC - HistorEE",
       "to": "A constant projection matrix has no ergodicity content"
     },
     {
@@ -20138,6 +20441,10 @@
     {
       "from": "MOC - HistorEE",
       "to": "A migrated institution collects local names not local forms"
+    },
+    {
+      "from": "MOC - HistorEE",
+      "to": "A missed prediction keeps its score and carries a footnote on what the miss shows"
     },
     {
       "from": "MOC - HistorEE",
@@ -20221,6 +20528,10 @@
     },
     {
       "from": "MOC - HistorEE",
+      "to": "An account book is silent on what its clerk did not need"
+    },
+    {
+      "from": "MOC - HistorEE",
       "to": "Ancarano's consilium 332 caps the passive partner's liability to a creditor at the company's body"
     },
     {
@@ -20266,6 +20577,10 @@
     {
       "from": "MOC - HistorEE",
       "to": "Blind re-coding workflow - operator, coder, application"
+    },
+    {
+      "from": "MOC - HistorEE",
+      "to": "Burgos judgments session - ships lost together 2026-12-29"
     },
     {
       "from": "MOC - HistorEE",
@@ -20569,7 +20884,15 @@
     },
     {
       "from": "MOC - HistorEE",
+      "to": "Losses of one year are weakly linked and losses of one event are not"
+    },
+    {
+      "from": "MOC - HistorEE",
       "to": "Lumpy loss alone closes the labour partner's share of loss at sea"
+    },
+    {
+      "from": "MOC - HistorEE",
+      "to": "Lydon 2009 on who bears the loss on a caravan"
     },
     {
       "from": "MOC - HistorEE",
@@ -21057,6 +21380,10 @@
     },
     {
       "from": "MOC - HistorEE",
+      "to": "The contrast to test is the shape of the hazard not land against sea"
+    },
+    {
+      "from": "MOC - HistorEE",
       "to": "The corporate components generalise expectations in time, socially and in substance"
     },
     {
@@ -21369,6 +21696,10 @@
     },
     {
       "from": "MOC - Historiography and method",
+      "to": "A clerk's page totals check a transcription and correct the printed series"
+    },
+    {
+      "from": "MOC - Historiography and method",
       "to": "A decaying surname mean cannot separate one process from a mixture of lineages"
     },
     {
@@ -21390,6 +21721,10 @@
     {
       "from": "MOC - Historiography and method",
       "to": "A migrated institution collects local names not local forms"
+    },
+    {
+      "from": "MOC - Historiography and method",
+      "to": "A missed prediction keeps its score and carries a footnote on what the miss shows"
     },
     {
       "from": "MOC - Historiography and method",
@@ -21433,6 +21768,10 @@
     },
     {
       "from": "MOC - Historiography and method",
+      "to": "An account book is silent on what its clerk did not need"
+    },
+    {
+      "from": "MOC - Historiography and method",
       "to": "Arrow-Debreu dissolves time rather than neglecting it"
     },
     {
@@ -21454,6 +21793,10 @@
     {
       "from": "MOC - Historiography and method",
       "to": "Brown tests equality where a risk reading predicts dispersion"
+    },
+    {
+      "from": "MOC - Historiography and method",
+      "to": "Burgos judgments session - ships lost together 2026-12-29"
     },
     {
       "from": "MOC - Historiography and method",
@@ -22693,6 +23036,10 @@
     },
     {
       "from": "MOC - Risk-sharing vs risk-pricing",
+      "to": "Burgos judgments session - ships lost together 2026-12-29"
+    },
+    {
+      "from": "MOC - Risk-sharing vs risk-pricing",
       "to": "Capping interest at the principal is a ruin-barrier device"
     },
     {
@@ -22790,6 +23137,14 @@
     {
       "from": "MOC - Risk-sharing vs risk-pricing",
       "to": "Lock-in and outcome-coupling are distinct bindings"
+    },
+    {
+      "from": "MOC - Risk-sharing vs risk-pricing",
+      "to": "Losses of one year are weakly linked and losses of one event are not"
+    },
+    {
+      "from": "MOC - Risk-sharing vs risk-pricing",
+      "to": "Lydon 2009 on who bears the loss on a caravan"
     },
     {
       "from": "MOC - Risk-sharing vs risk-pricing",
@@ -22978,6 +23333,10 @@
     {
       "from": "MOC - Risk-sharing vs risk-pricing",
       "to": "The contingent asiento is a missing form in loss_mitigation_forms"
+    },
+    {
+      "from": "MOC - Risk-sharing vs risk-pricing",
+      "to": "The contrast to test is the shape of the hazard not land against sea"
     },
     {
       "from": "MOC - Risk-sharing vs risk-pricing",
@@ -26957,6 +27316,10 @@
     },
     {
       "from": "Real Chancilleria de Valladolid",
+      "to": "Losses of one year are weakly linked and losses of one event are not"
+    },
+    {
+      "from": "Real Chancilleria de Valladolid",
       "to": "MOC - Spanish archives"
     },
     {
@@ -29366,6 +29729,14 @@
     {
       "from": "Stadsarchief Amsterdam - the notarial archive",
       "to": "Transkribus - managed HTR platform"
+    },
+    {
+      "from": "Stadsarchief Brugge - the Hanse and the nations",
+      "to": "An account book is silent on what its clerk did not need"
+    },
+    {
+      "from": "Stadsarchief Brugge - the Hanse and the nations",
+      "to": "Burgos judgments session - ships lost together 2026-12-29"
     },
     {
       "from": "Stadsarchief Brugge - the Hanse and the nations",
@@ -32822,6 +33193,42 @@
     {
       "from": "The contingent asiento is a missing form in loss_mitigation_forms",
       "to": "loss_mitigation_forms"
+    },
+    {
+      "from": "The contrast to test is the shape of the hazard not land against sea",
+      "to": "Burgos judgments session - ships lost together 2026-12-29"
+    },
+    {
+      "from": "The contrast to test is the shape of the hazard not land against sea",
+      "to": "Losses of one year are weakly linked and losses of one event are not"
+    },
+    {
+      "from": "The contrast to test is the shape of the hazard not land against sea",
+      "to": "Lydon 2009 on who bears the loss on a caravan"
+    },
+    {
+      "from": "The contrast to test is the shape of the hazard not land against sea",
+      "to": "MOC - Ergodicity and the time-ensemble distinction"
+    },
+    {
+      "from": "The contrast to test is the shape of the hazard not land against sea",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "The contrast to test is the shape of the hazard not land against sea",
+      "to": "MOC - Risk-sharing vs risk-pricing"
+    },
+    {
+      "from": "The contrast to test is the shape of the hazard not land against sea",
+      "to": "Outright loss narrows the share of loss a labour partner can survive at sea"
+    },
+    {
+      "from": "The contrast to test is the shape of the hazard not land against sea",
+      "to": "The amana-daman structure refuses to infer fault from loss"
+    },
+    {
+      "from": "The contrast to test is the shape of the hazard not land against sea",
+      "to": "Where the working partner bears the loss the venture stays on land"
     },
     {
       "from": "The corporate components generalise expectations in time, socially and in substance",
@@ -37069,6 +37476,10 @@
     },
     {
       "from": "Where the working partner bears the loss the venture stays on land",
+      "to": "Lydon 2009 on who bears the loss on a caravan"
+    },
+    {
+      "from": "Where the working partner bears the loss the venture stays on land",
       "to": "MOC - Ergodicity and the time-ensemble distinction"
     },
     {
@@ -37086,6 +37497,10 @@
     {
       "from": "Where the working partner bears the loss the venture stays on land",
       "to": "The amana-daman structure refuses to infer fault from loss"
+    },
+    {
+      "from": "Where the working partner bears the loss the venture stays on land",
+      "to": "The contrast to test is the shape of the hazard not land against sea"
     },
     {
       "from": "Where the working partner bears the loss the venture stays on land",
