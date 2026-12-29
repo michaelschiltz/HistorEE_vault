@@ -17,7 +17,9 @@ A working partner who ships half his savings as goods of his own on the comanda'
 | 25 years (a working life; assumed) | 86 % | 3.0 % a year | 1.9 % |
 | 100 years | 57 % | 1.5 % a year | 2.2 % |
 
-**Over a working life the gamble pays the typical agent, and most come through. Over a century it leaves the typical agent poorer and ruins two in five.** Over a short horizon most players of a long-run losing game are ahead. This is the time-average reversal of ergodicity economics at the scale of a career: the coin toss of Part 1, played by a factor rather than a gambler.
+**Over a working life the gamble pays the typical agent, and most come through. Over a century it leaves the typical agent poorer and ruins two in five.** What reverses the verdict is rare total loss. A wreck is unlikely in any one year, but the chance builds up: 14 % of these agents are ruined within 25 years and 43 % within a century. In the same runs without wrecks, carrying his goods is better at both horizons (3.8 % a year in each case, against 2.5 % and 3.1 % at home).
+
+*[Corrected 2026-12-29: this paragraph called the change "the time-average reversal of ergodicity economics" and compared it to the coin toss of Part 1. Both were wrong. In the model of Peters and Adamou (2022, eq. 2.4) the median growth rate is the same at every horizon, so it cannot favour one course over 25 years and the other over 100. In the coin toss most players are behind after eight throws and stay behind; this gamble pays him for a working life. The absorbing barrier does the work here. See the erratum in the `-SCORED.md` file.]*
 
 MS proposed it on 2026-12-13, before the run, as a "note in the margin". Taking on the risk of investing one's own capital may have been a gamble that some won by a few lucky voyages, though it ruins in the long run. Both forecasts then leaned against it (MS 0.30 and 0.40, ai 0.45), and the run bore it out.
 
