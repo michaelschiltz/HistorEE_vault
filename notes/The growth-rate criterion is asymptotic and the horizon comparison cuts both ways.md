@@ -32,6 +32,8 @@ That symmetry is worth stating in print rather than conceding under pressure. It
 
 The project's material — merchant houses, lineages, credit relationships, polities — involves horizons long relative to the recurrence of the perils in question. Ships were lost routinely, not once in $10^{-4}$ of voyages; sovereign payment stops recurred twice in one reign. The regime where the growth-rate criterion applies is the regime the sources describe. That is a defence of scope, and it should be made as one rather than by disputing the mathematics.
 
+**[Qualified 2026-12-29.]** This holds for ships lost one by one, and for houses, lineages and polities. It does not hold for a single merchant facing a disaster that takes all his ships at once. If such a disaster comes about once in a hundred years, 78 careers of 25 years in 100 never meet it, and the criterion says little about them. Name the horizon separately for the man and for the house: [[A career can be too short to meet the disaster that matters]].
+
 ## Links
 
 - [[Doctor Wakker and Wang 2020 on the ergodicity problem]]
@@ -40,6 +42,7 @@ The project's material — merchant houses, lineages, credit relationships, poli
 - [[Nothing in the ergodic theorem fails in geometric Brownian motion]]
 - [[A significant persistence coefficient is evidence against its own licensing condition]]
 - [[A single throw of dice cannot be evaluated by its expectation]]
+- [[A career can be too short to meet the disaster that matters]]
 - [[Time-average]]
 - [[MOC - Defending the ergodicity claim]]
 - [[MOC - Ergodicity and the time-ensemble distinction]]

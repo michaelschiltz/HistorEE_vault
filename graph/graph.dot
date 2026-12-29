@@ -3,6 +3,7 @@ digraph vault {
   node [style=filled, fontname="Helvetica", shape=ellipse];
   "A blind is a property of the channel not of the dataset" [fillcolor="#1b9e77", fontcolor="#222222", shape=ellipse];
   "A blind re-coding is only blind if the value sets are" [fillcolor="#1b9e77", fontcolor="#222222", shape=ellipse];
+  "A career can be too short to meet the disaster that matters" [fillcolor="#1b9e77", fontcolor="#222222", shape=ellipse];
   "A claim set chosen after the coding reports the analyst" [fillcolor="#1b9e77", fontcolor="#222222", shape=ellipse];
   "A clerk's page totals check a transcription and correct the printed series" [fillcolor="#1b9e77", fontcolor="#222222", shape=ellipse];
   "A coder's claim to have read a source in full is a self-report until a page count backs it" [fillcolor="#1b9e77", fontcolor="#222222", shape=ellipse];
@@ -603,6 +604,7 @@ digraph vault {
   "The archives departementales system" [fillcolor="#cfc9be", fontcolor="#222222", shape=ellipse];
   "The ascent narrative is the Jensen error as historiography" [fillcolor="#1b9e77", fontcolor="#222222", shape=ellipse];
   "The asiento de averia is the pooling-to-corporation hinge" [fillcolor="#1b9e77", fontcolor="#222222", shape=ellipse];
+  "The average over all investors cannot see a shared disaster" [fillcolor="#1b9e77", fontcolor="#222222", shape=ellipse];
   "The bakufu withdrew legal redress from sea loans to foreigners" [fillcolor="#1b9e77", fontcolor="#222222", shape=ellipse];
   "The better a rule survives the less its recurrence says about contact" [fillcolor="#1b9e77", fontcolor="#222222", shape=ellipse];
   "The bidding ko transfers from the liquidity-constrained to the liquid" [fillcolor="#1b9e77", fontcolor="#222222", shape=ellipse];
@@ -793,6 +795,17 @@ digraph vault {
   "A blind re-coding is only blind if the value sets are" -> "The deficit reading of absence is the scalar ranking in evidentiary form";
   "A blind re-coding is only blind if the value sets are" -> "The notarial security clause is boilerplate and cannot carry a typology";
   "A blind re-coding is only blind if the value sets are" -> "loss_mitigation_forms";
+  "A career can be too short to meet the disaster that matters" -> "A missed prediction keeps its score and carries a footnote on what the miss shows";
+  "A career can be too short to meet the disaster that matters" -> "Distinguish strong from weak ergodicity breaking";
+  "A career can be too short to meet the disaster that matters" -> "Losses of one year are weakly linked and losses of one event are not";
+  "A career can be too short to meet the disaster that matters" -> "MOC - Ergodicity and the time-ensemble distinction";
+  "A career can be too short to meet the disaster that matters" -> "MOC - HistorEE";
+  "A career can be too short to meet the disaster that matters" -> "MOC - Historiography and method";
+  "A career can be too short to meet the disaster that matters" -> "Pooling approaches the infinite ensemble and perpetual succession the infinite horizon";
+  "A career can be too short to meet the disaster that matters" -> "The average over all investors cannot see a shared disaster";
+  "A career can be too short to meet the disaster that matters" -> "The contrast to test is the shape of the hazard not land against sea";
+  "A career can be too short to meet the disaster that matters" -> "The growth-rate criterion is asymptotic and the horizon comparison cuts both ways";
+  "A career can be too short to meet the disaster that matters" -> "Time-average optimization is a survivorship property not an intention";
   "A claim set chosen after the coding reports the analyst" -> "A blind re-coding is only blind if the value sets are";
   "A claim set chosen after the coding reports the analyst" -> "A prediction is evidence only if its priority is committed";
   "A claim set chosen after the coding reports the analyst" -> "Count degrees of freedom not cells";
@@ -966,6 +979,7 @@ digraph vault {
   "A migrated institution collects local names not local forms" -> "Unilateral and bilateral commenda collapse on profit and separate on loss";
   "A migrated institution collects local names not local forms" -> "loss_mitigation_forms";
   "A migrated institution collects local names not local forms" -> "organizational_forms";
+  "A missed prediction keeps its score and carries a footnote on what the miss shows" -> "A career can be too short to meet the disaster that matters";
   "A missed prediction keeps its score and carries a footnote on what the miss shows" -> "A forecast from the record pitted against a forecast from the code locates where model and history part";
   "A missed prediction keeps its score and carries a footnote on what the miss shows" -> "A prediction is evidence only if its priority is committed";
   "A missed prediction keeps its score and carries a footnote on what the miss shows" -> "An account book is silent on what its clerk did not need";
@@ -1806,6 +1820,7 @@ digraph vault {
   "Brown tests equality where a risk reading predicts dispersion" -> "The tontine is pooling in form and dispersal in function";
   "Brown tests equality where a risk reading predicts dispersion" -> "Warichi re-randomises after absorption rather than diversifying";
   "Brown tests equality where a risk reading predicts dispersion" -> "loss_mitigation_forms";
+  "Burgos judgments session - ships lost together 2026-12-29" -> "A career can be too short to meet the disaster that matters";
   "Burgos judgments session - ships lost together 2026-12-29" -> "A clerk's page totals check a transcription and correct the printed series";
   "Burgos judgments session - ships lost together 2026-12-29" -> "A forecast from the record pitted against a forecast from the code locates where model and history part";
   "Burgos judgments session - ships lost together 2026-12-29" -> "A missed prediction keeps its score and carries a footnote on what the miss shows";
@@ -1820,6 +1835,7 @@ digraph vault {
   "Burgos judgments session - ships lost together 2026-12-29" -> "MOC - Risk-sharing vs risk-pricing";
   "Burgos judgments session - ships lost together 2026-12-29" -> "Rival accounts session - model runs, Venetian deeds and Barcelona 2026-12-23";
   "Burgos judgments session - ships lost together 2026-12-29" -> "Stadsarchief Brugge - the Hanse and the nations";
+  "Burgos judgments session - ships lost together 2026-12-29" -> "The average over all investors cannot see a shared disaster";
   "Burgos judgments session - ships lost together 2026-12-29" -> "The contrast to test is the shape of the hazard not land against sea";
   "C 66 - the Patent Rolls and the charters" -> "Archives departementales du Nord - the Chambre des comptes de Lille";
   "C 66 - the Patent Rolls and the charters" -> "MOC - British archives";
@@ -2260,6 +2276,7 @@ digraph vault {
   "Diversification runs across bottoms not across partners" -> "Polyandry is pooling under an absorbing barrier";
   "Diversification runs across bottoms not across partners" -> "Pooling's sign is set by the correlation of its baskets";
   "Diversification runs across bottoms not across partners" -> "The Fugger diversified activity while concentrating the barrier";
+  "Diversification runs across bottoms not across partners" -> "The average over all investors cannot see a shared disaster";
   "Diversification runs across bottoms not across partners" -> "The proverbs of diversification state the rule and omit its conditions";
   "Diversification runs across bottoms not across partners" -> "Under absorption pooling raises the probability of ruin to the power of the pool";
   "Do not claim history-dependence as the novelty" -> "Absorption is a path-dependence mechanism distinct from reinforcement";
@@ -3453,6 +3470,7 @@ digraph vault {
   "Loghi - the KNAW-Nationaal Archief HTR pipeline" -> "Open-source HTR stack - eScriptorium Kraken Loghi";
   "Loghi - the KNAW-Nationaal Archief HTR pipeline" -> "Transkribus - managed HTR platform";
   "Loghi - the KNAW-Nationaal Archief HTR pipeline" -> "VOC digital corpus - what is online and on what terms";
+  "Losses of one year are weakly linked and losses of one event are not" -> "A career can be too short to meet the disaster that matters";
   "Losses of one year are weakly linked and losses of one event are not" -> "A clerk's page totals check a transcription and correct the printed series";
   "Losses of one year are weakly linked and losses of one event are not" -> "Burgos judgments session - ships lost together 2026-12-29";
   "Losses of one year are weakly linked and losses of one event are not" -> "Diversification runs across bottoms not across partners";
@@ -3461,6 +3479,7 @@ digraph vault {
   "Losses of one year are weakly linked and losses of one event are not" -> "MOC - Risk-sharing vs risk-pricing";
   "Losses of one year are weakly linked and losses of one event are not" -> "Pooling's sign is set by the correlation of its baskets";
   "Losses of one year are weakly linked and losses of one event are not" -> "Premiums overstate the total-loss hazard about threefold";
+  "Losses of one year are weakly linked and losses of one event are not" -> "The average over all investors cannot see a shared disaster";
   "Lumpy loss alone closes the labour partner's share of loss at sea" -> "An absorbing barrier breaks ergodicity by construction";
   "Lumpy loss alone closes the labour partner's share of loss at sea" -> "Isqa qirad and commenda are a liability-variable triad";
   "Lumpy loss alone closes the labour partner's share of loss at sea" -> "MOC - Ergodicity and the time-ensemble distinction";
@@ -3611,6 +3630,7 @@ digraph vault {
   "MOC - Croatian archives" -> "The Dubrovnik quarantine of 1377";
   "MOC - Croatian archives" -> "The Ottoman documents at Dubrovnik";
   "MOC - Croatian archives" -> "The Ragusan chancery and notarial series";
+  "MOC - Defending the ergodicity claim" -> "A career can be too short to meet the disaster that matters";
   "MOC - Defending the ergodicity claim" -> "A constant projection matrix has no ergodicity content";
   "MOC - Defending the ergodicity claim" -> "A heuristic is defended by its error distribution not by its accuracy";
   "MOC - Defending the ergodicity claim" -> "A refutation that shares the estimand inherits the defect";
@@ -3857,6 +3877,7 @@ digraph vault {
   "MOC - Entity-shielding and corporate forms" -> "Where ko rules name a bearer beyond the drawer's security it follows the drafting regime";
   "MOC - Entity-shielding and corporate forms" -> "Who answers for a ko member's default was drafted not given";
   "MOC - Entity-shielding and corporate forms" -> "Yui 1934 - the law of ko and who bears a member's default";
+  "MOC - Ergodicity and the time-ensemble distinction" -> "A career can be too short to meet the disaster that matters";
   "MOC - Ergodicity and the time-ensemble distinction" -> "A common shock defeats the pool through its mean loading and the cross-section through its dispersion";
   "MOC - Ergodicity and the time-ensemble distinction" -> "A constant projection matrix has no ergodicity content";
   "MOC - Ergodicity and the time-ensemble distinction" -> "A contingency clause priced at zero is evidence for a time-average criterion";
@@ -3953,6 +3974,7 @@ digraph vault {
   "MOC - Ergodicity and the time-ensemble distinction" -> "The Nakai ledger scores as losses what present value scores as gains";
   "MOC - Ergodicity and the time-ensemble distinction" -> "The Wakker counterexample refutes expected log utility too";
   "MOC - Ergodicity and the time-ensemble distinction" -> "The absorbing barrier is a second route to the hypothesis not a sharpening of the first";
+  "MOC - Ergodicity and the time-ensemble distinction" -> "The average over all investors cannot see a shared disaster";
   "MOC - Ergodicity and the time-ensemble distinction" -> "The commenda splits a dynamic that has no utility representation";
   "MOC - Ergodicity and the time-ensemble distinction" -> "The contrast to test is the shape of the hazard not land against sea";
   "MOC - Ergodicity and the time-ensemble distinction" -> "The ensemble average is the local descriptor of a barrier-shielded agent";
@@ -4126,6 +4148,7 @@ digraph vault {
   "MOC - German archives" -> "Stiftung Hanseatisches Wirtschaftsarchiv - Hamburg";
   "MOC - German archives" -> "The German Wirtschaftsarchive - a distributed business archive";
   "MOC - HistorEE" -> "A blind is a property of the channel not of the dataset";
+  "MOC - HistorEE" -> "A career can be too short to meet the disaster that matters";
   "MOC - HistorEE" -> "A claim set chosen after the coding reports the analyst";
   "MOC - HistorEE" -> "A clerk's page totals check a transcription and correct the printed series";
   "MOC - HistorEE" -> "A constant projection matrix has no ergodicity content";
@@ -4363,6 +4386,7 @@ digraph vault {
   "MOC - HistorEE" -> "The amana-daman structure refuses to infer fault from loss";
   "MOC - HistorEE" -> "The ascent narrative is the Jensen error as historiography";
   "MOC - HistorEE" -> "The asiento de averia is the pooling-to-corporation hinge";
+  "MOC - HistorEE" -> "The average over all investors cannot see a shared disaster";
   "MOC - HistorEE" -> "The better a rule survives the less its recurrence says about contact";
   "MOC - HistorEE" -> "The coding commons must record stated rationale not only component presence";
   "MOC - HistorEE" -> "The colony's immune boundary is a graded configuration not a wall";
@@ -4450,6 +4474,7 @@ digraph vault {
   "MOC - HistorEE" -> "isqa";
   "MOC - Historiography and method" -> "A blind is a property of the channel not of the dataset";
   "MOC - Historiography and method" -> "A blind re-coding is only blind if the value sets are";
+  "MOC - Historiography and method" -> "A career can be too short to meet the disaster that matters";
   "MOC - Historiography and method" -> "A claim set chosen after the coding reports the analyst";
   "MOC - Historiography and method" -> "A clerk's page totals check a transcription and correct the printed series";
   "MOC - Historiography and method" -> "A decaying surname mean cannot separate one process from a mixture of lineages";
@@ -4771,6 +4796,7 @@ digraph vault {
   "MOC - Path dependence and sequence" -> "Reinforcement selects an attractor the ensemble average never occupies";
   "MOC - Path dependence and sequence" -> "Terminal wealth is permutation-invariant but survival is not";
   "MOC - Path dependence and sequence" -> "The persistence literature names non-ergodicity only in its geography branch";
+  "MOC - Risk-sharing vs risk-pricing" -> "A career can be too short to meet the disaster that matters";
   "MOC - Risk-sharing vs risk-pricing" -> "A concealed premium is evidence about the notary not about the price";
   "MOC - Risk-sharing vs risk-pricing" -> "A contingency clause priced at zero is evidence for a time-average criterion";
   "MOC - Risk-sharing vs risk-pricing" -> "A fair wager lowers both trajectories which maysir forbids and skin in the game permits";
@@ -4854,6 +4880,7 @@ digraph vault {
   "MOC - Risk-sharing vs risk-pricing" -> "The Fugger diversified activity while concentrating the barrier";
   "MOC - Risk-sharing vs risk-pricing" -> "The Venetian sea loan gave way first to a two-sided share and then to a one-sided one";
   "MOC - Risk-sharing vs risk-pricing" -> "The Yuan official-capital ship is a state commenda with an unrecorded loss rule";
+  "MOC - Risk-sharing vs risk-pricing" -> "The average over all investors cannot see a shared disaster";
   "MOC - Risk-sharing vs risk-pricing" -> "The bakufu withdrew legal redress from sea loans to foreigners";
   "MOC - Risk-sharing vs risk-pricing" -> "The bidding ko transfers from the liquidity-constrained to the liquid";
   "MOC - Risk-sharing vs risk-pricing" -> "The comanda ad societatem shares losses in the proportion of profits";
@@ -7185,6 +7212,18 @@ digraph vault {
   "The asiento de averia is the pooling-to-corporation hinge" -> "The depersonalised share was produced by honour not by pooling logic";
   "The asiento de averia is the pooling-to-corporation hinge" -> "The determinate-contingent typology carries the richness";
   "The asiento de averia is the pooling-to-corporation hinge" -> "limited-liability";
+  "The average over all investors cannot see a shared disaster" -> "A career can be too short to meet the disaster that matters";
+  "The average over all investors cannot see a shared disaster" -> "An absorbing barrier breaks ergodicity by construction";
+  "The average over all investors cannot see a shared disaster" -> "Bad luck is what the ensemble average calls the modal trajectory";
+  "The average over all investors cannot see a shared disaster" -> "Diversification runs across bottoms not across partners";
+  "The average over all investors cannot see a shared disaster" -> "Losses of one year are weakly linked and losses of one event are not";
+  "The average over all investors cannot see a shared disaster" -> "MOC - Ergodicity and the time-ensemble distinction";
+  "The average over all investors cannot see a shared disaster" -> "MOC - HistorEE";
+  "The average over all investors cannot see a shared disaster" -> "MOC - Risk-sharing vs risk-pricing";
+  "The average over all investors cannot see a shared disaster" -> "Pooling's sign is set by the correlation of its baskets";
+  "The average over all investors cannot see a shared disaster" -> "Shimai Soshitsu's testament splits a voyage stake across two or three ventures";
+  "The average over all investors cannot see a shared disaster" -> "The proverbs of diversification state the rule and omit its conditions";
+  "The average over all investors cannot see a shared disaster" -> "Time-average optimization is a survivorship property not an intention";
   "The bakufu withdrew legal redress from sea loans to foreigners" -> "Estado da India sweep and sea-loan sources 2026-12-06";
   "The bakufu withdrew legal redress from sea loans to foreigners" -> "GLOBALISE sweep and VOC bodemerij readings 2026-12-12";
   "The bakufu withdrew legal redress from sea loans to foreigners" -> "Legal violence is the weapon of the militarily insufficient";
@@ -7487,6 +7526,7 @@ digraph vault {
   "The general-particular boundary is unverifiable and its leakage subsidises sailing" -> "Scuttling rewards fraud in the sea loan";
   "The general-particular boundary is unverifiable and its leakage subsidises sailing" -> "The amana-daman structure refuses to infer fault from loss";
   "The general-particular boundary is unverifiable and its leakage subsidises sailing" -> "loss_mitigation_forms";
+  "The growth-rate criterion is asymptotic and the horizon comparison cuts both ways" -> "A career can be too short to meet the disaster that matters";
   "The growth-rate criterion is asymptotic and the horizon comparison cuts both ways" -> "A significant persistence coefficient is evidence against its own licensing condition";
   "The growth-rate criterion is asymptotic and the horizon comparison cuts both ways" -> "A single throw of dice cannot be evaluated by its expectation";
   "The growth-rate criterion is asymptotic and the horizon comparison cuts both ways" -> "Distinguish strong from weak ergodicity breaking";

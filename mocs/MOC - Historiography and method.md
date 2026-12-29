@@ -249,5 +249,6 @@ Where the sources for the European companies are and are not machine-readable is
 
 - [[Burgos judgments session - ships lost together 2026-12-29]] — session record: what happened in order, what MS decided, mistakes, what stays closed
 - [[A missed prediction keeps its score and carries a footnote on what the miss shows]] — how a disagreement over a miss became a rule, with the approved footnote
+- [[A career can be too short to meet the disaster that matters]] — most careers of 25 years never meet a disaster that comes once in a hundred; what that does to sources
 - [[An account book is silent on what its clerk did not need]] — Burgos: the causes of loss stood in the lost case files, not in the account of fees
 - [[A clerk's page totals check a transcription and correct the printed series]] — 131 of 144 pages agree; a year's printed total holds one of two accounts

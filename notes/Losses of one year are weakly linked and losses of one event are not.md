@@ -33,7 +33,7 @@ Merchants knew it. Mexican traders told the viceroy in 1774 that ships often lea
 
 ## What follows
 
-- **For the models.** A common event should be a rare blow that strikes every venture of a group, on top of each venture's own hazard. A constant correlation would be wrong in ordinary years and in terrible ones.
+- **For the models.** A common event should be a rare blow that strikes every venture of a group, on top of each venture's own hazard. A constant correlation would be wrong in ordinary years and in terrible ones. *Built the same day:* [[The average over all investors cannot see a shared disaster]].
 - **For the argument.** "The investor can bear the peril because he can spread it" needs a limit. His shield fails exactly when the shared event comes.
 - **A consequence to test.** Where one event could take everything, people should look past the investor to a larger or a compulsory pool. The Portuguese tax of 1649 that paid for convoys is one such case.
 
@@ -46,6 +46,8 @@ Merchants knew it. Mexican traders told the viceroy in 1774 that ships often lea
 
 ## Links
 
+- [[The average over all investors cannot see a shared disaster]]
+- [[A career can be too short to meet the disaster that matters]]
 - [[Pooling's sign is set by the correlation of its baskets]]
 - [[Diversification runs across bottoms not across partners]]
 - [[Premiums overstate the total-loss hazard about threefold]]

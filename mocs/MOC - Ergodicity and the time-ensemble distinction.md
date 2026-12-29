@@ -212,3 +212,5 @@ Hubbed at [[MOC - Defending the ergodicity claim]]; listed here because the sour
 
 - [[Losses of one year are weakly linked and losses of one event are not]] — Burgos 1566–77: 8 per cent paid, a link of about 0.03; Middelburg 1574 ruined 147 insurers at once
 - [[The contrast to test is the shape of the hazard not land against sea]] — three questions in place of terrain; the caravan separates them
+- [[The average over all investors cannot see a shared disaster]] — a model: the average stays at 1.62 while the ruined rise from 3 to 22 in 100; the best reserve goes from nothing to 40 per cent
+- [[A career can be too short to meet the disaster that matters]] — most careers of 25 years never meet a disaster that comes once in a hundred; what that does to sources

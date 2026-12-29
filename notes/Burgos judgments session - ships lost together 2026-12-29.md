@@ -69,7 +69,7 @@ The first forecast in each pair is the assistant's, the second MS's.
 1. A second reader. The reading pack is ready; the threshold is 16 of 20 entries.
 2. The minutes of the Castilian nation at Bruges, which may give causes for both periods ([[Stadsarchief Brugge - the Hanse and the nations]]).
 3. Why Casado Alonso counts nine judgments fewer in 1565/66 and 22 more in 1571–73.
-4. The next round of models: a rare event that strikes all ventures of a group at once. It needs its own predictions first.
+4. ~~The next round of models: a rare event that strikes all ventures of a group at once.~~ **Done the same evening.** Predictions were sealed first, four of six came out yes, and the two misses for MS were the convoy and the partial disaster; the second carries a footnote. See [[The average over all investors cannot see a shared disaster]] and [[A career can be too short to meet the disaster that matters]].
 
 ## Where everything is
 
@@ -84,6 +84,8 @@ The first forecast in each pair is the assistant's, the second MS's.
 
 ## Links
 
+- [[The average over all investors cannot see a shared disaster]]
+- [[A career can be too short to meet the disaster that matters]]
 - [[Diversification runs across bottoms not across partners]]
 - [[A forecast from the record pitted against a forecast from the code locates where model and history part]]
 - [[Rival accounts session - model runs, Venetian deeds and Barcelona 2026-12-23]]

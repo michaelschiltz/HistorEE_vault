@@ -42,8 +42,13 @@ A footnote for every miss would make predictions impossible to lose. Three condi
 - **The evidence comes from outside the miss.** Here it is the procedure of the court, a surviving suit and a second book. "The source must have been bad" would not do.
 - **The same is asked of a hit.** A prediction can also come true for a reason that has nothing to do with the claim, and then it needs the same footnote.
 
+## A second case, the same day
+
+MS missed a question on partial disasters by a little (0.548 against a limit of 0.5). The statement holds in 34 of the 48 settings listed beforehand, and at the setting that was scored it holds after about 32 years. The footnote says so and leaves the score. It also applies the third condition: the assistant's forecast was on the right side only because of the setting, so its hit is no evidence either ([[A career can be too short to meet the disaster that matters]]).
+
 ## Links
 
+- [[A career can be too short to meet the disaster that matters]]
 - [[A prediction is evidence only if its priority is committed]]
 - [[A forecast from the record pitted against a forecast from the code locates where model and history part]]
 - [[Rival accounts are tested on the same deeds by how well each foretold them]]

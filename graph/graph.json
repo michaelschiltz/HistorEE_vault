@@ -19,6 +19,15 @@
       "shape": "dot"
     },
     {
+      "id": "A career can be too short to meet the disaster that matters",
+      "type": "permanent",
+      "group": "seed",
+      "label": "A career can be too short to meet the disaster that matters",
+      "value": 26,
+      "color": "#1b9e77",
+      "shape": "dot"
+    },
+    {
       "id": "A claim set chosen after the coding reports the analyst",
       "type": "permanent",
       "group": "seed",
@@ -185,7 +194,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "A missed prediction keeps its score and carries a footnote on what the miss shows",
-      "value": 13,
+      "value": 16,
       "color": "#1b9e77",
       "shape": "dot"
     },
@@ -472,7 +481,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "An absorbing barrier breaks ergodicity by construction",
-      "value": 74,
+      "value": 75,
       "color": "#1b9e77",
       "shape": "dot"
     },
@@ -967,7 +976,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Bad luck is what the ensemble average calls the modal trajectory",
-      "value": 21,
+      "value": 22,
       "color": "#1b9e77",
       "shape": "dot"
     },
@@ -1183,7 +1192,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Burgos judgments session - ships lost together 2026-12-29",
-      "value": 29,
+      "value": 33,
       "color": "#cfc9be",
       "shape": "dot"
     },
@@ -1660,7 +1669,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Distinguish strong from weak ergodicity breaking",
-      "value": 32,
+      "value": 33,
       "color": "#1b9e77",
       "shape": "dot"
     },
@@ -1678,7 +1687,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Diversification runs across bottoms not across partners",
-      "value": 33,
+      "value": 36,
       "color": "#1b9e77",
       "shape": "dot"
     },
@@ -2992,7 +3001,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Losses of one year are weakly linked and losses of one event are not",
-      "value": 19,
+      "value": 25,
       "color": "#1b9e77",
       "shape": "dot"
     },
@@ -3757,7 +3766,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Pooling approaches the infinite ensemble and perpetual succession the infinite horizon",
-      "value": 44,
+      "value": 46,
       "color": "#1b9e77",
       "shape": "dot"
     },
@@ -3784,7 +3793,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Pooling's sign is set by the correlation of its baskets",
-      "value": 72,
+      "value": 73,
       "color": "#1b9e77",
       "shape": "dot"
     },
@@ -4333,7 +4342,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Shimai Soshitsu's testament splits a voyage stake across two or three ventures",
-      "value": 18,
+      "value": 19,
       "color": "#1b9e77",
       "shape": "dot"
     },
@@ -5427,6 +5436,15 @@
       "shape": "dot"
     },
     {
+      "id": "The average over all investors cannot see a shared disaster",
+      "type": "permanent",
+      "group": "seed",
+      "label": "The average over all investors cannot see a shared disaster",
+      "value": 24,
+      "color": "#1b9e77",
+      "shape": "dot"
+    },
+    {
       "id": "The bakufu withdrew legal redress from sea loans to foreigners",
       "type": "permanent",
       "group": "seed",
@@ -5557,7 +5575,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The contrast to test is the shape of the hazard not land against sea",
-      "value": 16,
+      "value": 17,
       "color": "#1b9e77",
       "shape": "dot"
     },
@@ -5710,7 +5728,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The growth-rate criterion is asymptotic and the horizon comparison cuts both ways",
-      "value": 39,
+      "value": 42,
       "color": "#1b9e77",
       "shape": "dot"
     },
@@ -5998,7 +6016,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The proverbs of diversification state the rule and omit its conditions",
-      "value": 28,
+      "value": 29,
       "color": "#1b9e77",
       "shape": "dot"
     },
@@ -6268,7 +6286,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Time-average optimization is a survivorship property not an intention",
-      "value": 76,
+      "value": 78,
       "color": "#1b9e77",
       "shape": "dot"
     },
@@ -6736,7 +6754,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Defending the ergodicity claim",
-      "value": 154,
+      "value": 155,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6781,7 +6799,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Ergodicity and the time-ensemble distinction",
-      "value": 276,
+      "value": 280,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6826,7 +6844,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - HistorEE",
-      "value": 780,
+      "value": 784,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6835,7 +6853,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Historiography and method",
-      "value": 326,
+      "value": 328,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6898,7 +6916,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Risk-sharing vs risk-pricing",
-      "value": 281,
+      "value": 284,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -7061,6 +7079,50 @@
     {
       "from": "A blind re-coding is only blind if the value sets are",
       "to": "loss_mitigation_forms"
+    },
+    {
+      "from": "A career can be too short to meet the disaster that matters",
+      "to": "A missed prediction keeps its score and carries a footnote on what the miss shows"
+    },
+    {
+      "from": "A career can be too short to meet the disaster that matters",
+      "to": "Distinguish strong from weak ergodicity breaking"
+    },
+    {
+      "from": "A career can be too short to meet the disaster that matters",
+      "to": "Losses of one year are weakly linked and losses of one event are not"
+    },
+    {
+      "from": "A career can be too short to meet the disaster that matters",
+      "to": "MOC - Ergodicity and the time-ensemble distinction"
+    },
+    {
+      "from": "A career can be too short to meet the disaster that matters",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "A career can be too short to meet the disaster that matters",
+      "to": "MOC - Historiography and method"
+    },
+    {
+      "from": "A career can be too short to meet the disaster that matters",
+      "to": "Pooling approaches the infinite ensemble and perpetual succession the infinite horizon"
+    },
+    {
+      "from": "A career can be too short to meet the disaster that matters",
+      "to": "The average over all investors cannot see a shared disaster"
+    },
+    {
+      "from": "A career can be too short to meet the disaster that matters",
+      "to": "The contrast to test is the shape of the hazard not land against sea"
+    },
+    {
+      "from": "A career can be too short to meet the disaster that matters",
+      "to": "The growth-rate criterion is asymptotic and the horizon comparison cuts both ways"
+    },
+    {
+      "from": "A career can be too short to meet the disaster that matters",
+      "to": "Time-average optimization is a survivorship property not an intention"
     },
     {
       "from": "A claim set chosen after the coding reports the analyst",
@@ -7753,6 +7815,10 @@
     {
       "from": "A migrated institution collects local names not local forms",
       "to": "organizational_forms"
+    },
+    {
+      "from": "A missed prediction keeps its score and carries a footnote on what the miss shows",
+      "to": "A career can be too short to meet the disaster that matters"
     },
     {
       "from": "A missed prediction keeps its score and carries a footnote on what the miss shows",
@@ -11116,6 +11182,10 @@
     },
     {
       "from": "Burgos judgments session - ships lost together 2026-12-29",
+      "to": "A career can be too short to meet the disaster that matters"
+    },
+    {
+      "from": "Burgos judgments session - ships lost together 2026-12-29",
       "to": "A clerk's page totals check a transcription and correct the printed series"
     },
     {
@@ -11169,6 +11239,10 @@
     {
       "from": "Burgos judgments session - ships lost together 2026-12-29",
       "to": "Stadsarchief Brugge - the Hanse and the nations"
+    },
+    {
+      "from": "Burgos judgments session - ships lost together 2026-12-29",
+      "to": "The average over all investors cannot see a shared disaster"
     },
     {
       "from": "Burgos judgments session - ships lost together 2026-12-29",
@@ -12929,6 +13003,10 @@
     {
       "from": "Diversification runs across bottoms not across partners",
       "to": "The Fugger diversified activity while concentrating the barrier"
+    },
+    {
+      "from": "Diversification runs across bottoms not across partners",
+      "to": "The average over all investors cannot see a shared disaster"
     },
     {
       "from": "Diversification runs across bottoms not across partners",
@@ -17704,6 +17782,10 @@
     },
     {
       "from": "Losses of one year are weakly linked and losses of one event are not",
+      "to": "A career can be too short to meet the disaster that matters"
+    },
+    {
+      "from": "Losses of one year are weakly linked and losses of one event are not",
       "to": "A clerk's page totals check a transcription and correct the printed series"
     },
     {
@@ -17733,6 +17815,10 @@
     {
       "from": "Losses of one year are weakly linked and losses of one event are not",
       "to": "Premiums overstate the total-loss hazard about threefold"
+    },
+    {
+      "from": "Losses of one year are weakly linked and losses of one event are not",
+      "to": "The average over all investors cannot see a shared disaster"
     },
     {
       "from": "Lumpy loss alone closes the labour partner's share of loss at sea",
@@ -18333,6 +18419,10 @@
     {
       "from": "MOC - Croatian archives",
       "to": "The Ragusan chancery and notarial series"
+    },
+    {
+      "from": "MOC - Defending the ergodicity claim",
+      "to": "A career can be too short to meet the disaster that matters"
     },
     {
       "from": "MOC - Defending the ergodicity claim",
@@ -19320,6 +19410,10 @@
     },
     {
       "from": "MOC - Ergodicity and the time-ensemble distinction",
+      "to": "A career can be too short to meet the disaster that matters"
+    },
+    {
+      "from": "MOC - Ergodicity and the time-ensemble distinction",
       "to": "A common shock defeats the pool through its mean loading and the cross-section through its dispersion"
     },
     {
@@ -19701,6 +19795,10 @@
     {
       "from": "MOC - Ergodicity and the time-ensemble distinction",
       "to": "The absorbing barrier is a second route to the hypothesis not a sharpening of the first"
+    },
+    {
+      "from": "MOC - Ergodicity and the time-ensemble distinction",
+      "to": "The average over all investors cannot see a shared disaster"
     },
     {
       "from": "MOC - Ergodicity and the time-ensemble distinction",
@@ -20393,6 +20491,10 @@
     {
       "from": "MOC - HistorEE",
       "to": "A blind is a property of the channel not of the dataset"
+    },
+    {
+      "from": "MOC - HistorEE",
+      "to": "A career can be too short to meet the disaster that matters"
     },
     {
       "from": "MOC - HistorEE",
@@ -21344,6 +21446,10 @@
     },
     {
       "from": "MOC - HistorEE",
+      "to": "The average over all investors cannot see a shared disaster"
+    },
+    {
+      "from": "MOC - HistorEE",
       "to": "The better a rule survives the less its recurrence says about contact"
     },
     {
@@ -21689,6 +21795,10 @@
     {
       "from": "MOC - Historiography and method",
       "to": "A blind re-coding is only blind if the value sets are"
+    },
+    {
+      "from": "MOC - Historiography and method",
+      "to": "A career can be too short to meet the disaster that matters"
     },
     {
       "from": "MOC - Historiography and method",
@@ -22976,6 +23086,10 @@
     },
     {
       "from": "MOC - Risk-sharing vs risk-pricing",
+      "to": "A career can be too short to meet the disaster that matters"
+    },
+    {
+      "from": "MOC - Risk-sharing vs risk-pricing",
       "to": "A concealed premium is evidence about the notary not about the price"
     },
     {
@@ -23305,6 +23419,10 @@
     {
       "from": "MOC - Risk-sharing vs risk-pricing",
       "to": "The Yuan official-capital ship is a state commenda with an unrecorded loss rule"
+    },
+    {
+      "from": "MOC - Risk-sharing vs risk-pricing",
+      "to": "The average over all investors cannot see a shared disaster"
     },
     {
       "from": "MOC - Risk-sharing vs risk-pricing",
@@ -32631,6 +32749,54 @@
       "to": "limited-liability"
     },
     {
+      "from": "The average over all investors cannot see a shared disaster",
+      "to": "A career can be too short to meet the disaster that matters"
+    },
+    {
+      "from": "The average over all investors cannot see a shared disaster",
+      "to": "An absorbing barrier breaks ergodicity by construction"
+    },
+    {
+      "from": "The average over all investors cannot see a shared disaster",
+      "to": "Bad luck is what the ensemble average calls the modal trajectory"
+    },
+    {
+      "from": "The average over all investors cannot see a shared disaster",
+      "to": "Diversification runs across bottoms not across partners"
+    },
+    {
+      "from": "The average over all investors cannot see a shared disaster",
+      "to": "Losses of one year are weakly linked and losses of one event are not"
+    },
+    {
+      "from": "The average over all investors cannot see a shared disaster",
+      "to": "MOC - Ergodicity and the time-ensemble distinction"
+    },
+    {
+      "from": "The average over all investors cannot see a shared disaster",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "The average over all investors cannot see a shared disaster",
+      "to": "MOC - Risk-sharing vs risk-pricing"
+    },
+    {
+      "from": "The average over all investors cannot see a shared disaster",
+      "to": "Pooling's sign is set by the correlation of its baskets"
+    },
+    {
+      "from": "The average over all investors cannot see a shared disaster",
+      "to": "Shimai Soshitsu's testament splits a voyage stake across two or three ventures"
+    },
+    {
+      "from": "The average over all investors cannot see a shared disaster",
+      "to": "The proverbs of diversification state the rule and omit its conditions"
+    },
+    {
+      "from": "The average over all investors cannot see a shared disaster",
+      "to": "Time-average optimization is a survivorship property not an intention"
+    },
+    {
       "from": "The bakufu withdrew legal redress from sea loans to foreigners",
       "to": "Estado da India sweep and sea-loan sources 2026-12-06"
     },
@@ -33837,6 +34003,10 @@
     {
       "from": "The general-particular boundary is unverifiable and its leakage subsidises sailing",
       "to": "loss_mitigation_forms"
+    },
+    {
+      "from": "The growth-rate criterion is asymptotic and the horizon comparison cuts both ways",
+      "to": "A career can be too short to meet the disaster that matters"
     },
     {
       "from": "The growth-rate criterion is asymptotic and the horizon comparison cuts both ways",

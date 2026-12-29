@@ -6,8 +6,8 @@
 
 |                                                    | count |
 |----------------------------------------------------|------:|
-| Notes in `notes/`                                  |   742 |
-| of which `permanent` (arguments)                   |   355 |
+| Notes in `notes/`                                  |   744 |
+| of which `permanent` (arguments)                   |   357 |
 | of which `reference` (archives, editions, tooling) |   335 |
 | of which `source` (literature)                     |    52 |
 | Maps of Content in `mocs/`                         |    29 |
@@ -16,7 +16,7 @@
 
 | status       | count |
 |--------------|------:|
-| `seed`       |   344 |
+| `seed`       |   346 |
 | `stub`       |    10 |
 | `superseded` |     1 |
 

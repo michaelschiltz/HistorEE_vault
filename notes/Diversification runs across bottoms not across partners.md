@@ -34,6 +34,8 @@ Sailing in convoy, as the Spanish *flotas* did, reduced perils that struck ships
 
 **[Added 2026-12-29] The case is Middelburg.** From 1568 the Castilian wool ships could sail only in convoy and under licence. In February 1574 rebels took the whole fleet, and 147 underwriters were ruined at once (Casado Alonso 2021, 337–338). In ordinary years the link between losses was weak: [[Losses of one year are weakly linked and losses of one event are not]].
 
+**[Added 2026-12-29] The trade-off in a model.** A convoy that halves the danger to each ship, and then loses all or nothing, ruins 31 investors in 100 over 25 years if they have everything at sea. Yet it gives the highest average and the highest middle fortune. Over the long run it pays only with a reserve at home ([[The average over all investors cannot see a shared disaster]]). That a convoy halves the danger is assumed.
+
 **[Added 2026-12-29] The models agree on the main point.** In HistorEE_models a man alone with two ventures of his own grows exactly as fast as two partners who pool one each. The gain comes from the number of ventures. What a partnership adds is access to a second one.
 
 ## The counter-proverb
@@ -42,6 +44,7 @@ Mark Twain inverted the rule in *Pudd'nhead Wilson* (1894): "Put all your eggs i
 
 ## Links
 
+- [[The average over all investors cannot see a shared disaster]]
 - [[Losses of one year are weakly linked and losses of one event are not]]
 - [[Under absorption pooling raises the probability of ruin to the power of the pool]]
 - [[Pooling's sign is set by the correlation of its baskets]]
