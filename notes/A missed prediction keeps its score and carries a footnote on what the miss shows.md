@@ -53,4 +53,4 @@ A footnote for every miss would make predictions impossible to lose. Three condi
 
 ## Source
 
-Exchange between MS and the assistant, 29 December 2026. The three conditions were added when this note was written and have not been discussed. HistorEE_models `predictions/2026-12-29-burgos-shared-losses.md` (`bb1a30c`). Pages: Casado Alonso 2021, Zotero `673YXUF8`.
+Exchange between MS and the assistant, 29 December 2026. The three conditions were proposed by the assistant when this note was written, and MS agreed to them the same day. HistorEE_models `predictions/2026-12-29-burgos-shared-losses.md` (`bb1a30c`). Pages: Casado Alonso 2021, Zotero `673YXUF8`.
