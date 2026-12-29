@@ -27,7 +27,7 @@ Its text, as Shiba prints it from 『大日本史料』 12編22巻 459頁 (1937 
 
 So the rule bounds each stake from above as well as splitting it.
 
-**[Corrected 2026-12-29.]** This note first called the last clause a reserve and set it beside the Bava Metzia thirds and the *Qābus-nāma* sixths. It is not one. *Mimochi* is a way of living. The article opens on the same word, calling a *mimochi* above one's station a very bad thing, and only then turns to trade. It sets no share of capital aside.
+**[Corrected 2026-12-29.]** This note first called the last clause a reserve and set it beside the Bava Metzia thirds and the *Qābus-nāma* sixths. It is not one. *Mimochi* is a way of living. The article opens on the same word, calling a *mimochi* above one's station a very bad thing, and only then turns to trade. It sets no share of capital aside. MS agrees with this reading.
 
 **To whom.** Tokuzaemon, Sōshitsu's grandson through a daughter, whom he had adopted as his heir; Sōshitsu was 72 (Shiba 1937 下 p. 24, image). Vaporis prints the address line, "To: Kamiya Tokuzaemon", and calls him the adopted son (doc. 26). His text is a set of excerpts and leaves out the passage on voyages, so it cannot serve to check it.
 
