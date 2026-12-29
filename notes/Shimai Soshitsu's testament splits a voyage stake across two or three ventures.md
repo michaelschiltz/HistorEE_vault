@@ -23,9 +23,13 @@ Its text, as Shiba prints it from 『大日本史料』 12編22巻 459頁 (1937 
 - **A cap.** Put out 500 匁 or 1 貫目 at a time.
 - **Company.** Only inside another's venture («宗怡などの中に»), deferring to him («宗怡次第»).
 - **Spreading.** At 2 貫目, send it to two or three places, never one.
-- **A reserve.** The article ends by holding all other conduct to about half one's means («我ふんさいの半分ほとの身もち»).
+- **Thrift.** The article ends: in all other matters, live at about half your station («其外之事何事も我ふんさいの半分ほとの身もち其内にも可然候»).
 
-So the rule is fractional and fenced, like the Bava Metzia thirds and the *Qābus-nāma* sixths in [[Sweep 2026-11-24 - medieval and early modern statements of diversification]]. It bounds each stake from above as well as splitting it.
+So the rule bounds each stake from above as well as splitting it.
+
+**[Corrected 2026-12-29.]** This note first called the last clause a reserve and set it beside the Bava Metzia thirds and the *Qābus-nāma* sixths. It is not one. *Mimochi* is a way of living. The article opens on the same word, calling a *mimochi* above one's station a very bad thing, and only then turns to trade. It sets no share of capital aside.
+
+**To whom.** Tokuzaemon, Sōshitsu's grandson through a daughter, whom he had adopted as his heir; Sōshitsu was 72 (Shiba 1937 下 p. 24, image). Vaporis prints the address line, "To: Kamiya Tokuzaemon", and calls him the adopted son (doc. 26). His text is a set of excerpts and leaves out the passage on voyages, so it cannot serve to check it.
 
 **What it corrects.** The sweep had the testament only through Sorokina and Shashkov's paraphrase: savings put into several businesses. The text spreads voyage stakes, not businesses. The earliest surviving merchant code states both terms, but for the trade in which the barrier was nearest, which fits [[Diversification runs across bottoms not across partners]].
 

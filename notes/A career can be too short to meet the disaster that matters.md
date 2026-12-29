@@ -43,7 +43,12 @@ The table was made after the scoring. It scores nothing, and the miss stands wit
 
 Were reserves and compulsory pools kept by bodies that outlived their members rather than by single merchants? If so, the horizon would be one explanation. Enforcement, taxation and the plain need to pay for warships are others, and a test must separate them. **It needs predictions of its own before any source is opened for it.**
 
-Already known, so no longer a test: the compulsory convoys of Castile from 1568, the Portuguese tax of 1649, and the reserves urged in Bava Metzia, the *Qābus-nāma* and Shimai's testament. The last two are advice to a son and to an heir, so they speak for a household.
+Already known, so no longer a test:
+- the compulsory convoys of Castile from 1568, and the Portuguese tax of 1649;
+- the reserves urged in Bava Metzia and the *Qābus-nāma*;
+- the rule of two or three places in Shimai's testament.
+
+The *Qābus-nāma* was written for the author's son Gīlānshāh (*Encyclopædia Iranica*, "Kaykāvus b. Eskandar" and "ʿOnṣor-al-Maʿāli"), and Shimai's testament for his adopted heir ([[Shimai Soshitsu's testament splits a voyage stake across two or three ventures]]). Both look past the life of the writer.
 
 ## Limits
 

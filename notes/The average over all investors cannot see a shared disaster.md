@@ -56,7 +56,7 @@ MS asked, before the script was written, whether one of the sealed questions was
 - [[Pooling's sign is set by the correlation of its baskets]]
 - [[Bad luck is what the ensemble average calls the modal trajectory]]
 - [[An absorbing barrier breaks ergodicity by construction]]
-- [[Shimai Soshitsu's testament splits a voyage stake across two or three ventures]] — the rule that uses both remedies
+- [[Shimai Soshitsu's testament splits a voyage stake across two or three ventures]] — one of the two remedies: spreading, with a cap on each stake
 - [[The proverbs of diversification state the rule and omit its conditions]]
 - [[MOC - Ergodicity and the time-ensemble distinction]]
 - [[MOC - Risk-sharing vs risk-pricing]]

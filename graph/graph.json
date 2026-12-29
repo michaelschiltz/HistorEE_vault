@@ -23,7 +23,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "A career can be too short to meet the disaster that matters",
-      "value": 26,
+      "value": 27,
       "color": "#1b9e77",
       "shape": "dot"
     },
@@ -4810,7 +4810,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Sweep 2026-11-24 - medieval and early modern statements of diversification",
-      "value": 19,
+      "value": 18,
       "color": "#cfc9be",
       "shape": "dot"
     },
@@ -7107,6 +7107,10 @@
     {
       "from": "A career can be too short to meet the disaster that matters",
       "to": "Pooling approaches the infinite ensemble and perpetual succession the infinite horizon"
+    },
+    {
+      "from": "A career can be too short to meet the disaster that matters",
+      "to": "Shimai Soshitsu's testament splits a voyage stake across two or three ventures"
     },
     {
       "from": "A career can be too short to meet the disaster that matters",
